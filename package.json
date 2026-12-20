@@ -1,1 +1,17 @@
-{"name":"atlas-navigation","version":"1.0.0","private":true}
+{
+  "name": "atlas-navigation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Atlas navigation app",
+  "scripts": {
+    "build": "node scripts/build-web.js",
+    "android:sync": "npm run build && npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "7.4.3",
+    "@capacitor/core": "7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "7.4.3"
+  }
+}
