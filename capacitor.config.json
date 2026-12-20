@@ -1,0 +1,6 @@
+{
+  "appId": "com.novera.atlasnavigation",
+  "appName": "Atlas",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
