@@ -29,6 +29,8 @@ jobs:
         run: npm run build
       - name: Generate Android project
         run: npx cap add android
+      - name: Declare Android GPS permissions
+        run: node scripts/ensure-android-location-permissions.js
       - name: Sync Capacitor
         run: npx cap sync android
       - name: Build debug APK
