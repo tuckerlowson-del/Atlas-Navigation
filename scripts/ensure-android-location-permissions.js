@@ -18,6 +18,7 @@ if (!manifest.includes("<manifest") || !manifest.includes("<application")) {
 const requiredEntries = [
   '<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />',
   '<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />',
+  '<uses-permission android:name="android.permission.POST_NOTIFICATIONS" />',
   '<uses-feature android:name="android.hardware.location.gps" android:required="false" />'
 ];
 
